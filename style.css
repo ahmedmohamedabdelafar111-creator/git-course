@@ -1,0 +1,363 @@
+*{
+    font-family: sans-serif;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+header{
+    height: 100vh;
+    background: url(img/home_bg.jpeg) center/cover no-repeat;
+    position: relative;
+}
+.prim{
+    color: orange;
+    font-size: 2em;
+}
+.btn{
+    display: inline-block;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 15px;
+}
+.btn-primary{
+    
+        color: aliceblue;
+        border: 1px solid white; 
+        text-decoration: none;
+        text-align: center;
+        display: inline-block;
+       
+    
+}
+.btn-primary:hover, .btn-secondry:hover {
+    background: orange;
+}
+.nov img{
+    width: 80px;
+    margin-left: 100px;
+}
+.nov{
+    display: flex;
+    justify-content: space-between;
+    background-image:linear-gradient(to right, rgba(255, 255, 255, 0.407), rgba(255, 166, 0, 0.6));
+    align-items: center;
+}
+.nov ul li{
+    list-style: none;
+}
+.nov ul li a{
+text-decoration: none;
+padding: 15px 20px;
+color: aliceblue;
+font-size: 1.1em;
+font-weight: 600;
+}
+.nov ul{
+    display: flex;
+    margin-right: 100px;
+    
+}
+.nov ul li a:hover {
+    border-bottom: 2px solid white;
+}
+header .content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 75%;
+}
+header .content h1{
+    font-size: 2.5em;
+    font-weight: 700; color: aliceblue;
+}
+header .content p{
+    font-size: 1.2em;
+    margin: 20px 0 40px 0;
+    color: aliceblue;
+}
+header::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background:rgba(0, 0, 0, 0.6);
+}
+header *{
+    z-index: 10;
+}
+.container{
+    max-width: 1100px;
+    margin: auto;
+}
+.about{
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f4f4f4;
+}
+.about .title{
+    text-align: center;
+    margin-bottom: 4rem;
+}
+.about h2 ,
+.offers h2
+{
+    font-size: 2.5em;
+    margin-bottom: 20px;
+}
+.about h2{
+    color: #383848;
+}
+.about .title p {
+font-size: .9em;
+color: #9a9a9a;
+font-weight: 700;
+}
+
+.abt-content{
+    display: flex;
+    justify-content: space-between;
+
+}
+.abt-content p{
+    font-weight: 700;
+    font-size: 15px;
+    color: rgba(0, 0, 0, 0.726);
+    margin-right: 7rem;
+    line-height: 1.6;
+}
+.btn-secondry{
+    text-decoration: none;
+    color: #f4f4f4;
+    background: #383848;
+    margin-top:2rem;
+}
+.offers{
+    height: 80vh;
+    background: url(img/offer-background.jpg) center center/cover fixed;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    margin-bottom: 4rem;
+   
+}
+.offers h2{
+    color: orange;
+}
+.tit p{
+     color: white;
+     font-weight: 500;
+     margin-bottom: 20px;
+}
+.offitm{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+.offitm img{
+    width: 200px;
+}
+.offitm h3{
+    font-size: 1.4em;
+    font-weight: 600;
+    margin: 15px 0;
+}
+.offitm p{
+    padding: 0 20px;
+    font-size: .9em;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+.prim-text{
+    font-size: 21px;
+    font-weight: 600;
+    margin-left: 5px;
+    color: gold;
+}
+.menu{
+    background-image: linear-gradient(to left, orange , white 95% );
+    padding: 4rem 0;
+}
+.menu .tit h2{
+    font-size: 3.5em;
+    font-weight: 700;
+    color: #383848;
+    margin-bottom: 20px;
+}
+.menu .tit p{
+    font-size: 2.5em;
+    font-weight: 500;
+    color: black;
+}
+.menu .tit{
+    text-align: center;
+    margin-bottom: 4rem;
+}
+.menu-items{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.menu-items img{ 
+      width: 80px;
+    border-radius: 50px;
+    margin-right: 20px;
+}
+.menu-item{
+    display: flex;
+    margin: 40px;
+    justify-content: center;
+}
+.menu-item h3{
+    font-size: 1.5em;
+    font-weight: 700;
+    position: relative;
+}
+.menu-item p{
+    font-size: 1.2;
+    font-weight: 500;
+    color: darkslateblue;
+    margin-top: 10px;
+}
+.menu-item span{
+         color: darkslateblue;
+         position: absolute;
+         top: 0;
+         right: 0;
+}
+.menu .M{
+    background: orange;
+    color: white;
+    border: 15PX solid transparent;
+    border-radius: 10px;
+    display: block;
+    margin: auto;
+    margin-top: 20px;
+    cursor: pointer;
+}
+.menu .M:hover{
+    background-color: coral;
+}
+.daytime{
+    background: url(img/daytime_bg.jpeg) center center/cover fixed no-repeat;
+}
+.daytime-items{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 100%;
+    height: 40vh;
+}
+
+    
+
+.daytime-item1 h3{
+    font-size: 1.5em;
+    font-weight: 700;
+    color: rgba(0, 0, 0, 0.655);
+    margin-top: 20px;
+}
+.daytime-item1 p{
+  
+    font-size: 1.2em;
+    font-weight: 600;
+    margin-top: 10px;
+    color:  rgba(0, 0, 0, 0.655);
+}
+.gallary{
+    background: url(img/offer-background.jpg) center center/cover no-repeat;
+    padding: 6rem 0 6rem;
+}
+.imggallary img{
+    width: 280px;
+    height: 200px;
+    border-radius: 15px;
+    margin: 20px;
+    opacity: 0.8;
+    
+}
+.gallary h2{
+    color: #f4f4f4;
+     font-size: 2.2em;
+     margin-bottom: 20px;
+     text-align: center;
+}
+.imggallary{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.imggallary img:hover{
+    opacity: 1;
+}
+.contact{
+    padding: 5rem 0;
+    background-image: linear-gradient(wheat ,white);
+    display: flex;
+}
+.contact .container{
+    max-width: 900px;
+}
+.contact-content{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.contact-info{
+    width: 50%;
+}
+.contact-info div{
+    margin: 30px 0;
+    line-height: 1.7;
+}
+.contact-info h3{
+    font-size: 28px;
+    color: black;
+    margin-bottom: 10px;
+    font-weight: 700;
+
+}
+.contact-info p{
+    font-size: 19px;
+    margin-right: 5px;
+}
+.contact-info i{
+    margin-right: 10px;
+    color: black;
+}
+.contact-info a i{
+   padding: 10px;
+   background: black;
+   color: #f4f4f4;
+   border-radius: 50%;
+   font-size: 20px;
+}
+.contact-content .form{
+    width: 50%;
+}
+.form input,
+.textarea {
+    display: block;
+    width: 100%;
+    padding: 20px 15px;
+    margin: 20px 0;
+    border: none;
+    background-color: rgba(0, 0, 0, 0.289);
+}
+
+.contact .btn{
+    background: grey;
+    color: black;
+    text-align: center;
+   
+}
+.contact .btn:hover{
+    cursor: pointer;
+    background: orange;
+}
